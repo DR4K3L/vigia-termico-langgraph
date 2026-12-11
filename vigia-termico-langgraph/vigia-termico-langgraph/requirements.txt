@@ -1,0 +1,14 @@
+# Rangos acotados a la versión mayor; tras instalar, congela lo exacto con:
+#   pip freeze > requirements.lock
+langgraph>=1.0,<2
+langgraph-checkpoint-sqlite>=3.0,<4
+langchain-core>=1.0,<2
+langchain-google-genai>=3.0,<5
+langchain-groq>=1.0,<2
+langchain-mcp-adapters>=0.3.1,<0.4
+mcp>=1.28
+langsmith>=0.4,<1
+python-dotenv>=1.0,<2
+requests>=2.32,<3
+pydantic>=2.7,<3
+pytest>=8,<10

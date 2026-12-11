@@ -1,0 +1,59 @@
+{
+  "_comentario": "Cliente MCP de Zapier en modo genérico (parámetros confirmados con explorar_zapier.py --acciones). El código llama execute_zapier_read_action / execute_zapier_write_action con app, acción y tool_name FIJOS. ${...} se lee del .env; {campo} lo llena cada herramienta. worksheet = número gid de la pestaña (#gid= en la URL).",
+  "servidores": {
+    "zapier": {
+      "transport": "streamable_http",
+      "url_env": "ZAPIER_MCP_URL",
+      "token_env": "ZAPIER_MCP_TOKEN"
+    }
+  },
+  "alias": {
+    "sheets_buscar": {
+      "modo": "execute",
+      "tipo": "read",
+      "selected_api": "GoogleSheetsV2CLIAPI",
+      "action": "find_many_rows",
+      "tool_name": "google_sheets_lookup_spreadsheet_rows_advanced",
+      "params": {
+        "spreadsheet": "${VIGIA_SHEET_ID}",
+        "worksheet": "${VIGIA_WS_LECTURAS}",
+        "lookup_key": "COL$A",
+        "lookup_value": "{circuito}",
+        "row_count": "48",
+        "bottom_up": "true"
+      }
+    },
+    "sheets_agregar": {
+      "modo": "execute",
+      "tipo": "write",
+      "selected_api": "GoogleSheetsV2CLIAPI",
+      "action": "add_row",
+      "tool_name": "google_sheets_create_spreadsheet_row",
+      "params": {
+        "spreadsheet": "${VIGIA_SHEET_ID}",
+        "worksheet": "${VIGIA_WS_ORDENES}",
+        "COL$A": "{id_orden}",
+        "COL$B": "{circuito}",
+        "COL$C": "{prioridad}",
+        "COL$D": "{resumen}",
+        "COL$E": "{estado}",
+        "COL$F": "{creada}"
+      }
+    },
+    "gmail_enviar": {
+      "modo": "execute",
+      "tipo": "write",
+      "selected_api": "GoogleMailV2CLIAPI",
+      "action": "message",
+      "tool_name": "gmail_send_email",
+      "params": {
+        "to": [
+          "{destinatario}"
+        ],
+        "subject": "{asunto}",
+        "body": "{cuerpo}",
+        "body_type": "plain"
+      }
+    }
+  }
+}

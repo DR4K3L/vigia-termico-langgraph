@@ -1,0 +1,14 @@
+id_orden,circuito,prioridad,resumen,estado,creada
+OT-C07-202612091534,C07,alta,"Circuito C07 en ALARMA por temperatura de 70.33 °C (supera el umbral duro de 70 °C, regla K01). Corriente actual 79.69 A. Se requiere inspección urgente.",pendiente_aprobacion,2026-12-09T15:34
+OT-C15-202612091534,C15,alta,Circuito C15 en ALARMA con temperatura de 70.51°C y corriente de 69.6 A (supera umbrales según regla K01). Se requiere inspección urgente.,pendiente_aprobacion,2026-12-09T15:34
+OT-C07-202612091756,C07,alta,"Temperatura de 79.69 °C (supera umbral de 70 °C, K01). Se requiere inspección urgente.",pendiente_aprobacion,2026-12-09T17:56
+OT-C07-202612101137,C07,alta,Circuito C07 en ALARMA con temperatura actual de 79.69 C (supera umbral K01 de 70 C). Corriente de 92.1 A. Se requiere inspección urgente.,pendiente_aprobacion,2026-12-10T11:37
+OT-C15-202612101137,C15,alta,Circuito C15 en ALARMA. Temperatura actual de 70.51 °C excede el umbral de 70 °C (K01). Se requiere inspección prioritaria.,pendiente_aprobacion,2026-12-10T11:37
+OT-C15-202612101623,C15,alta,Circuito C15 en estado ALARMA con temperatura actual de 70.51 °C (supera umbral K01).,pendiente_aprobacion,2026-12-10T16:23
+OT-C07-202612111112,C07,alta,"Circuito C07 en ALARMA por temperatura de 70.33 °C (>70 °C, K01). Corriente actual 79.69 A (máx 92.1 A). Se sugiere inspección prioritaria.",pendiente_aprobacion,2026-12-11T11:12
+OT-C07-202612111113,C07,alta,"Conclusión: El circuito C07 está en ALARMA por temperatura 70.33°C > umbral 70°C (K01). Evidencia: t5=70.33°C, i5=90.82A, actual=79.69°C, max_corriente=92.1A, faltantes=0. Acción: Revisar conexión y carga del circuito, verificar sensor de temperatura y planear inspección in situ antes de que la temperatura supere 75°C.",pendiente_aprobacion,2026-12-11T11:13
+OT-C07-202612111122,C07,alta,"C07 en ALARMA por temperatura de 79.69 °C (supera el umbral duro de 70 °C, regla K01). Se requiere inspección inmediata del circuito.",pendiente_aprobacion,2026-12-11T11:22
+OT-C07-202612111122,C07,alta,"C07 en ALARMA por temperatura de 79.69 °C (supera umbral duro > 70 °C, fuente K01). Corriente actual 90.82 A. Se sugiere inspección prioritaria.",pendiente_aprobacion,2026-12-11T11:22
+OT-C07-202612111124,C07,alta,Estado ALARMA: Temperatura actual 79.69 °C supera el umbral de 70 °C (K01). Se requiere inspección inmediata.,pendiente_aprobacion,2026-12-11T11:24
+OT-C07-202612111125,C07,alta,"C07 presentó temperatura máxima de 78.44 °C a las 21:00 (hoja lecturas_oro), superando el umbral de alarma de 70 °C (K01). Se sugiere inspección térmica y verificación de cargas.",pendiente_aprobacion,2026-12-11T11:25
+OT-C07-202612111125,C07,alta,"Circuito C07 en ALARMA por temperatura de 70.33 °C (> 70 °C, regla K01). Corriente actual 79.69 A. Se requiere inspección prioritaria.",pendiente_aprobacion,2026-12-11T11:25
